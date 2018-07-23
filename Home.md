@@ -3,7 +3,7 @@ Welcome to the Aloof wiki! [WIP]
 Contents:
 * [The Basic Class](/blunty666/Aloof/wiki/The-Basic-Class)
 * [The 'Main' Class and Creating + Running a Program](/blunty666/Aloof/wiki/The-'Main'-Class-and-Running-an-Aloof-Program)
-* [Accessing static variables + methods](/blunty666/Aloof/wiki/Accessing-Class-Variables-and-Methods)
+* [Accessing Class Variables and Methods](/blunty666/Aloof/wiki/Accessing-Class-Variables-and-Methods)
 * Creating an Instance
 * Accessing Instance Variables + Methods
 * The Instance Constructor
