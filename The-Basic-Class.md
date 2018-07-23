@@ -1,7 +1,7 @@
 A class is a Lua file with several properties defined within it.
 
 ## The Class Property ##
-The most basic class only has a name (in Aloof class names must start with a capital letter), e.g.:
+The most basic class only has a name (in Aloof class names must start with a capital letter), e.g.
 ```lua
 class = "MyFirstClass"
 ```
@@ -15,7 +15,7 @@ package = "blunty666.aloof_tutorial"
 
 class = "MyFirstClass"
 ```
-This would give our class the full class name of 'blunty666.aloof_tutorial.MyFirstClass'
+This would give our class the full class name of **blunty666.aloof_tutorial.MyFirstClass**
 
 This class still doesn't do much so let's add some variables.
 
@@ -29,7 +29,7 @@ static = {
 	},
 }
 ```
-This adds a static variable called myFirstStaticVariable with the starting value of 100
+This adds a static variable called **myFirstStaticVariable** with the starting value of **100**
 
 ### Instance Variables ###
 We can add instance variables by adding the following to the class:
@@ -38,7 +38,7 @@ variables = {
 	myFirstInstanceVariable = "hello world",
 }
 ```
-This adds an instance variable called myFirstInstanceVariable with the starting value of "hello world"
+This adds an instance variable called **myFirstInstanceVariable** with the starting value of **"hello world"**
 
 Note: If we want to create a variable with a 'nil' starting value, we currently have to define it as:
 ```lua
