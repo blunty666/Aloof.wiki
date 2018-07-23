@@ -30,6 +30,7 @@ static = {
 }
 ```
 This adds a static variable called **myFirstStaticVariable** with the starting value of **100**
+Static variables are shared throughout the class and any instances of the class, changing the value of myFirstStaticVariable from one instance will change it for all instances of the class.
 
 ### Instance Variables ###
 We can add instance variables by adding the following to the class:
@@ -39,6 +40,7 @@ variables = {
 }
 ```
 This adds an instance variable called **myFirstInstanceVariable** with the starting value of **"hello world"**
+Instance variables are unique to each class instance, changing the value of myFirstInstanceVariable in one instance will not change it in any others. Instance variables cannot be accessed without first creating an instance of the class.
 
 Note: If we want to create a variable with a 'nil' starting value, we currently have to define it as:
 ```lua
