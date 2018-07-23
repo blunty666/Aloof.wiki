@@ -92,6 +92,9 @@ methods = {
 	end,
 }
 ```
+
+We can now save this file as our first class. We will save it as **AloofTutorial/classes/MyFirstClass.lua**
+
 Now we want to be able to use this class in our first program, to do this we need to let Aloof know how to start and run our program.
 
 Next ->
