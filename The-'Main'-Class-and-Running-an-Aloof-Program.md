@@ -21,7 +21,8 @@ We will save this class as **AloofTutorial/classes/Main.lua**
 Bringing this all together we can now create the start file for our program where we let Aloof know how to run our program:
 ```lua
 local PROGRAM_PATH = fs.getDir(shell.getRunningProgram())
-shell.run("aloof/run.lua", fs.combine(PROGRAM_PATH, "classes"), "blunty666.aloof_tutorial.Main")
+local classPath = fs.combine(PROGRAM_PATH, "classes")
+shell.run("aloof/run.lua", classPath, "blunty666.aloof_tutorial.Main")
 ```
 We start off by getting the running directory, in our current example this would be the AloofTutorial folder.
 We then run the aloof program **aloof/run.lua** passing the class path as the first argument, and the 'Main' class as the second.
