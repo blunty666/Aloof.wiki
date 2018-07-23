@@ -2,7 +2,7 @@ Welcome to the Aloof wiki! [WIP]
 
 Contents:
 * [The Basic Class](/blunty666/Aloof/wiki/The-Basic-Class)
-* The 'Main' Class and Creating + Running a Program
+* [The 'Main' Class and Creating + Running a Program](/blunty666/Aloof/wiki/The-'Main'-Class-and-Running-an-Aloof-Program)
 * Accessing static variables + methods
 * Creating an Instance
 * Accessing Instance Variables + Methods
